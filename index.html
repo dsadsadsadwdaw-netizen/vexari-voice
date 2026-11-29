@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VEXARI VOICE</title>
+<meta name="description" content="Бесплатный войс-ченджер для Windows: 16 голосов, саундпад и темы.">
+<meta property="og:title" content="VEXARI VOICE">
+<meta property="og:description" content="Бесплатный войс-ченджер для Windows">
+<link rel="icon" href="icon.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Unbounded:wght@800&display=swap">
+<style>
+/* one column: app, then subscribe + like, then download; download is always open */
+:root {
+  color-scheme: dark;
+  --bg: #0b0506; --panel: #170a0d; --line: #3a1820; --fg: #f7f2f2; --dim: #b9a5a8; --red: #e0182f; --red-hi: #ff3a4f;
+  --display: "Unbounded", "Arial Black", sans-serif; --body: "Manrope", "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; background: radial-gradient(70rem 36rem at 50% -8rem, #4a0a17 0%, transparent 70%), var(--bg);
+  color: var(--fg); font: 500 1rem/1.55 var(--body); padding: 2.5rem 1rem 3rem;
+}
+main { max-width: 34rem; margin: 0 auto; display: grid; gap: 1.75rem; }
+[hidden] { display: none !important; }
+header { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+header img { width: 6rem; height: 6rem; border-radius: 1.4rem; }
+header div { flex: 1 1 14rem; min-width: 0; }
+h1 { margin: 0 0 .35rem; font: 800 clamp(1.5rem, 6.5vw, 2.1rem)/1.1 var(--display); }
+p { margin: 0; }
+.dim { color: var(--dim); }
+.support { display: grid; gap: .85rem; }
+.row { display: flex; flex-wrap: wrap; gap: .75rem; }
+a.btn {
+  flex: 1 1 12rem; display: flex; align-items: center; justify-content: center; gap: .6rem; min-height: 3.5rem; padding: .75rem 1.25rem;
+  border-radius: .9rem; text-decoration: none; text-align: center; font-weight: 800; color: var(--fg); transition: background .2s, border-color .2s;
+}
+a.btn svg { width: 1.35rem; height: 1.35rem; flex: none; fill: currentColor; }
+.ask { background: var(--panel); border: 1px solid var(--line); }
+.ask:hover { border-color: var(--red-hi); }
+.get { background: var(--red); font-size: 1.15rem; min-height: 4.25rem; }
+.get:hover { background: #c01026; }
+a:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.download { display: grid; gap: .7rem; }
+.download a.btn { flex: none; }
+h2 { margin: 0 0 .6rem; font-size: 1.1rem; font-weight: 800; }
+ol { margin: 0; padding-left: 1.3rem; display: grid; gap: .5rem; }
+footer { border-top: 1px solid var(--line); padding-top: 1.25rem; font-size: .9rem; color: var(--dim); display: grid; gap: .5rem; }
+footer a { color: var(--fg); }
+@media (prefers-reduced-motion: reduce) { a.btn { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.webp" width="96" height="96" alt="">
+    <div>
+      <h1>VEXARI VOICE</h1>
+      <p class="dim">Бесплатный войс-ченджер для Windows. 16 голосов, саундпад, 11 тем.</p>
+    </div>
+  </header>
+
+  <section class="support" id="support" hidden>
+    <p>Если прога зашла, подпишись на канал и поставь лайк. Так я пойму, что её стоит развивать дальше.</p>
+    <div class="row">
+      <a class="btn ask" id="sub" target="_blank" rel="noopener" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a2.3 2.3 0 0 0 2.3-2.2H9.700A2.300 2.300 0 0 0 12 22Zm7-6v-5a7 7 0 0 0-5.500-6.800V3.500a1.500 1.500 0 0 0-3 0v.700A7 7 0 0 0 5 11v5l-2 2v1h18v-1l-2-2Z"/></svg>
+        Подписаться
+      </a>
+      <a class="btn ask" id="like" target="_blank" rel="noopener" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h4v11H2V10Zm20 1a2 2 0 0 0-2-2h-6l1-4.600v-.300c0-.400-.200-.800-.400-1.100L13.500 2 7.600 8c-.400.300-.600.800-.600 1.300V19a2 2 0 0 0 2 2h8.500c.800 0 1.500-.500 1.800-1.200l2.600-7c.100-.300.100-.500.100-.800v-1Z"/></svg>
+        Поставить лайк
+      </a>
+    </div>
+  </section>
+
+  <section class="download">
+    <a class="btn get" href="https://github.com/dsadsadsadwdaw-netizen/vexari-voice/releases/download/v2.1.0/VEXARI-VOICE-2.1.0.zip">Скачать VEXARI VOICE</a>
+    <p class="dim">Версия 2.1.0, ZIP, 119 МБ. Нужна 64-битная Windows 10 или 11.</p>
+  </section>
+
+  <section>
+    <h2>Как установить</h2>
+    <ol>
+      <li>Распакуй архив и запусти установщик VEXARI VOICE.</li>
+      <li>Чтобы голос слышали в Discord и играх, поставь VB-CABLE из архива. Распакуй его, запусти VBCABLE_Setup_x64.exe от имени администратора, нажми Install Driver и перезагрузи компьютер. Если VB-CABLE уже стоит, пропусти этот шаг.</li>
+      <li>Нажми «Автонастройка» в программе, а в Discord выбери устройство ввода CABLE Output.</li>
+    </ol>
+  </section>
+
+  <footer>
+    <p>Windows может показать предупреждение: у программы нет платной цифровой подписи. Подробная инструкция на русском и английском лежит в архиве.</p>
+    <p>VB-CABLE сделала компания <a href="https://www.vb-cable.com" target="_blank" rel="noopener">VB-Audio</a>. VB-CABLE is a donationware, all participations are welcome.</p>
+  </footer>
+</main>
+<script>
+// Paste the links here. A button without a link stays hidden.
+const CHANNEL = ""; // https://www.youtube.com/@name
+const VIDEO = "";   // https://youtu.be/XXXXXXXXXXX
+const show = (id, href) => {
+  const el = document.getElementById(id);
+  el.href = href;
+  el.hidden = false;
+  document.getElementById("support").hidden = false;
+};
+if (CHANNEL) show("sub", CHANNEL + "?sub_confirmation=1");
+if (VIDEO) show("like", VIDEO);
+</script>
+</body>
+</html>
