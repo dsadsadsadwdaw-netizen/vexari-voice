@@ -4,7 +4,9 @@
 
 **[Скачать последнюю версию](https://github.com/dsadsadsadwdaw-netizen/vexari-voice/releases/latest)**
 
-- 16 голосов, каждый можно настроить и сохранить
+- 100 голосов в 6 категориях: люди, существа, техника, микрофоны, студия, приколы
+- 20 плагинов: автотюн, вокодер, хор, эхо и другие
+- каждый голос можно настроить и сохранить в пресеты
 - саундпад и запись изменённого голоса
 - 11 тем, 8 фонов или своё фото
 - горячие клавиши и Push-to-Talk
@@ -17,5 +19,7 @@
 ## Сторонние компоненты
 
 Лицензии лежат в архиве, в папке `Лицензии - Licenses`.
+
+3D-стикеры голосов: [Fluent Emoji](https://github.com/microsoft/fluentui-emoji), Microsoft, MIT License.
 
 VB-CABLE не является частью программы. Это отдельный продукт компании VB-Audio Software, в архиве лежит его оригинальный пакет без изменений: [www.vb-cable.com](https://www.vb-cable.com). VB-CABLE is a donationware, all participations are welcome.
